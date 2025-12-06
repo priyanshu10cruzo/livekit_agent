@@ -1,0 +1,25 @@
+# Requirements for Intelligent Interruption Agent
+# 
+# IMPORTANT: This is a workspace project. You have two options:
+#
+# Option 1: Install from workspace (recommended for development)
+#   pip install -e ./livekit-agents
+#   pip install -e ./livekit-plugins/livekit-plugins-openai
+#   pip install -e ./livekit-plugins/livekit-plugins-deepgram
+#   pip install -e ./livekit-plugins/livekit-plugins-cartesia
+#   pip install -e ./livekit-plugins/livekit-plugins-silero
+#   pip install -e ./livekit-plugins/livekit-plugins-turn-detector
+#
+# Option 2: Install from PyPI (for production/testing without local changes)
+#   Use the packages listed below
+
+# Core dependencies
+python-dotenv>=1.0.1
+
+# LiveKit Agents and Plugins (if installing from PyPI)
+# Uncomment these if not installing from workspace:
+# livekit-agents[openai,deepgram,cartesia,silero,turn-detector]>=1.0
+
+# For development/testing
+pytest>=7.0.0
+pytest-asyncio>=0.25.3
